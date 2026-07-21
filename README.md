@@ -1,6 +1,7 @@
 # 🏠 Italian House Price Analysis
 
 **Authors:** Gabriele Fiocchi & Francesco Frattini
+
 **Dataset:** [Italy House Prices - Kaggle](https://www.kaggle.com/datasets/tommasoramella/italy-house-prices?select=sale_raw.csv) (scraped from immobiliare.it)
 
 ## Overview
